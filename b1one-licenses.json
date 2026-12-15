@@ -59,7 +59,13 @@
       "type": "standard",
       "expires": "2027-12-15",
       "created": "2026-12-15",
-      "notes": ""
+      "notes": "",
+      "devices": [
+        "bx-mxok1iqh-918scwlvb"
+      ],
+      "lastDeviceAt": "2026-12-15T10:24:40.221Z",
+      "browserId": "bx-mxok1iqh-918scwlvb",
+      "activatedAt": "2026-12-15T10:24:40.221Z"
     }
   }
 }
