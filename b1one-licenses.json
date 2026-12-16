@@ -1,6 +1,6 @@
 {
-  "_info": "Protocollo B1ONE ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ Registro Licenze. Modificare solo tramite il License Manager (index.html).",
-  "_updated": "2026-12-15",
+  "_info": "Protocollo B1ONE ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Registro Licenze. Modificare solo tramite il License Manager (index.html).",
+  "_updated": "2026-12-16",
   "_version": "1.0",
   "licenses": {
     "B1ONE-MONA-XXXX-0001": {
@@ -11,7 +11,7 @@
       "type": "lifetime",
       "expires": null,
       "created": "2026-07-25",
-      "notes": "Licenza sviluppatore ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ accesso perpetuo illimitato"
+      "notes": "Licenza sviluppatore ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ accesso perpetuo illimitato"
     },
     "B1ONE-DEMO-0000-0000": {
       "studio": "Studio Demo",
@@ -22,7 +22,7 @@
       "maxDevices": 3,
       "expires": "2027-12-31",
       "created": "2026-07-25",
-      "notes": "Licenza demo ÃÂÃÂ¢ÃÂÃÂÃÂÃÂ non distribuire"
+      "notes": "Licenza demo ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ non distribuire"
     },
     "B1ONE-7TJL-HKZC-GW55": {
       "studio": "Predator",
@@ -66,6 +66,16 @@
       "lastDeviceAt": "2026-12-15T10:24:40.221Z",
       "browserId": "bx-mxok1iqh-918scwlvb",
       "activatedAt": "2026-12-15T10:24:40.221Z"
+    },
+    "B1ONE-K3J7-V9DC-MLFY": {
+      "studio": "Marescutti Riccardo",
+      "owner": "Riccardo Marescutti",
+      "email": "rmarescu87@gmail.com",
+      "active": true,
+      "type": "standard",
+      "expires": "2027-12-16",
+      "created": "2026-12-16",
+      "notes": ""
     }
   }
 }
