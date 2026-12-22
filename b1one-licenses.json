@@ -98,6 +98,16 @@
       "notes": "",
       "maxDevices": 3,
       "devices": []
+    },
+    "B1ONE-S4CK-JQFM-APPM": {
+      "studio": "Vincenzo Gasparella",
+      "owner": "Vincenzo",
+      "email": "Gasparella Gasparella.m@gmail.com",
+      "active": true,
+      "type": "standard",
+      "expires": "2027-12-22",
+      "created": "2026-12-22",
+      "notes": ""
     }
   }
 }
